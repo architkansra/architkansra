@@ -1,16 +1,14 @@
-## Hi there 👋
+# 🤖 Saanchit Agents
 
-<!--
-**architkansra/architkansra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI-powered automation — content, deals & tools, 24/7.
 
-Here are some ideas to get you started:
+## 📣 Join us FREE
+- **Telegram Channel:** [t.me/saanchitagents](https://t.me/saanchitagents)
+- **Blog & Site:** [architkansra.github.io/Telegram](https://architkansra.github.io/Telegram/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ What we do
+- 📰 AI-generated articles & news digests — daily
+- 💸 Best deals & offers — affiliate picks
+- 🛠️ Tools, bots & automation guides
+
+⭐ Star this profile & join the channel — everything is free!
